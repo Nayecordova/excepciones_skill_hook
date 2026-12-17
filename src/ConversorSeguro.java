@@ -9,6 +9,7 @@ public class ConversorSeguro {
             return valorDefecto;
         }
 
+        
         try {
             return Integer.parseInt(texto.trim());
         } catch (NumberFormatException ex) {
